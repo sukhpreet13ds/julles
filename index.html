@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julles - Exclusive Pilates Studio for Women</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <!-- Animate.css Compat -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.compat.css" />
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header animate__animated animate__fadeInDown">
+        <div class="logo-container">
+            <img src="assets/julles-logo.svg" alt="Julles Logo" class="logo-img">
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section container">
+            <div class="hero-content animate__animated animate__fadeInLeft">
+                <p class="hero-description">
+                    My name is Khadijah, I’m a Pilates instructor and Pilates studio owner of a company called Julles Studio. We run a Pilates studio for women in Kuwait. 
+                    <br><br>
+                    Back in 2010, I brought Pilates to Kuwait - before most people had even heard of it, and I’ve worked with over 10,000 women. Time and time again, these women share that they’ve regained their sense of life again. 
+                    <br><br>
+                    Many busy women are struggling because stress and burnout are showing up in their body - tightness, pain, poor sleep - and they cannot switch off. 
+                    <br><br>
+                    Right now, I’m finishing my Instructor Trainer qualification so I can run internationally recognised <span id="dots">...</span><button id="readMoreBtn" class="read-more-btn">Read more</button><span id="moreText" class="more-text-hidden"> Pilates teacher-training courses here in Kuwait - taught by me, Khadijah - in both English and Arabic. Because I’m a local woman who speaks the language and understands the culture, it removes the travel, language, and culture barriers, and makes it easier for women to get certified, change careers, earn more, or have something meaningful after retirement.
+                    <br><br>
+                    The bigger picture is a world where women everywhere live pain-free, using Pilates, breathwork, and better alignment to rely less on medication for everyday aches and pains. <button id="readLessBtn" class="read-less-btn">Read less</button></span>
+                </p>
+            </div>
+            <div class="hero-video-container animate__animated animate__fadeInRight">
+                <div class="video-wrapper">
+                    <video id="hero-video" src="assets/julles-hero-video.mp4" playsinline preload="metadata"></video>
+                    <!-- Custom Play Overlay -->
+                    <div class="video-overlay" id="video-overlay">
+                        <button class="play-btn" aria-label="Play video">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Second Section (Intro & CTA) -->
+        <section class="intro-section container">
+            <div class="intro-content text-center animate-on-scroll">
+                <p class="intro-text-1">
+                    Women feel seen, safe and genuinely taken care of; they get rid of their pains and reach their goals whether its strength, flexibility, or destress. Julles is an exclusive place for women who carry a lot on their shoulders - looking after everyone except for themselves.
+                </p>
+                <p class="intro-text-2">
+                    Women in Julles arrive early and stay after class to unwind. They connect with other women or enjoy quiet time alone drinking coffee or tea.
+                </p>
+                <div class="cta-wrapper">
+                    <a href="#" class="cta-btn">BOOK YOUR FIRST CLASS, START THE TRANSFORMATION</a>
+                    <span class="cta-subtext">Or Call us on <a href="tel:+96566010678">+96 566010678</a></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Third Section (Pain Points) -->
+        <section class="points-section container text-center">
+            <h2 class="section-title animate-on-scroll">Pain points of women - when they hear this - it resonates:</h2>
+            
+            <div class="points-image-container animate-on-scroll">
+                <img src="assets/points-image.png" alt="Women practicing Pilates with instructor" class="points-img">
+            </div>
+
+            <!-- Pain Points Grid -->
+            <div class="points-grid animate-on-scroll">
+                <div class="point-item">
+                    <p class="point-text">- Are you stressed out?</p>
+                </div>
+                <div class="point-item">
+                    <p class="point-text">- Do you have a lot on your shoulders?</p>
+                </div>
+                <div class="point-item">
+                    <p class="point-text">- Looking after everyone except yourself?</p>
+                </div>
+                
+                <div class="point-item">
+                    <p class="point-text">- Are you fed up with Dr. visits and taking medication?</p>
+                </div>
+                <div class="point-item">
+                    <p class="point-text">- Are you tired of physiotherapy without feeling and seeing results?</p>
+                </div>
+                <div class="point-item">
+                    <p class="point-text">- The knee pain, back pain and neck pain does not fade away?</p>
+                </div>
+                
+                <div class="point-item">
+                    <p class="point-text">- Do you exercise every day in a big gym and still do not see results?</p>
+                </div>
+                <div class="point-item">
+                    <p class="point-text">- Are you tired of the loud music in the big gyms?</p>
+                </div>
+                <div class="point-item empty-item">
+                    <!-- Empty space matching the design -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Answers & Solutions Section -->
+        <section class="answers-section container">
+            <h2 class="answers-title animate-on-scroll">Do you want the instructor to watch every move you do in class to ensure correct performance and ensuring your safety.</h2>
+            
+            <div class="answers-grid">
+                <div class="answers-image-col animate-on-scroll">
+                    <img src="assets/answers-left.png" alt="Pilates Session" class="answers-img">
+                </div>
+                <div class="answers-content-col animate-on-scroll">
+                    <h3 class="answers-subtitle">Why did other approaches fail?</h3>
+                    <ul class="answers-list">
+                        <li>Intimidating gyms, and intimidating machines without having an instructor to guide her through every move.</li>
+                        <li>Unlimited membership adds pressure on her to attend every day, and makes her feel she failed when she could not commit to the unlimited access.</li>
+                        <li>Lack of supervision during classes, lack of knowledge and expertise from the instructors and the woman does not feel safe.</li>
+                    </ul>
+
+                    <h3 class="answers-subtitle mt-40">Solution:</h3>
+                    <ul class="answers-list">
+                        <li>Where women feel seen, and restored.</li>
+                        <li>Women receive personal guidance in a safe, supportive environment where the exercise is gentle yet effective.</li>
+                        <li>Julles is a place where she can arrive early and stay after to have her coffee or tea in a quite place - to focus on herself, to reset and connect with women like herself.</li>
+                        <li>Women in Julles are supervised and guided from the moment she walks in the studio, and during the Pilates classes even if its a group class, and she will receive real corrections and modifications.</li>
+                        <li>Women in Julles reach their goals through a monthly membership with specific number of visits that suits their lifestyle - without pressure.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Methodology Section -->
+        <section class="methodology-section container">
+            <h2 class="methodology-title text-center animate-on-scroll">Methodology</h2>
+            
+            <div class="methodology-grid">
+                <!-- Card 1 -->
+                <div class="methodology-card animate-on-scroll">
+                    <div class="card-img-wrapper">
+                        <img src="assets/review-1.png" alt="Methodology 1" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-title">Settle The Nervous System Description</h4>
+                        <p class="card-text">create a calm, safe start so her body stops bracing and "locking up." We achieve this through the initial intake, understanding her goals and any injuries, prescribing a beginners class that involves breathing and activation of deep muscles.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="methodology-card animate-on-scroll">
+                    <div class="card-img-wrapper">
+                        <img src="assets/review-2.png" alt="Methodology 2" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-title">Decompress & Align Description</h4>
+                        <p class="card-text">Releasing tight muscles, and strengthening the weak ones. Through Pilates reformer we release tight areas (neck, shoulders, back) and start rebuilding the ideal posture.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="methodology-card animate-on-scroll">
+                    <div class="card-img-wrapper">
+                        <img src="assets/review-3.png" alt="Methodology 3" class="card-img">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-title">Core That Holds Description</h4>
+                        <p class="card-text">We strengthen the deep core muscles, so her posture doesn't collapse the moment she's tired or stressed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Khadijah Section -->
+        <section class="about-section container">
+            <div class="about-grid">
+                <div class="about-content-col animate-on-scroll">
+                    <h2 class="about-title">About Khadijah</h2>
+                    <h5 class="about-subtitle">Julles Studio since 2005.</h5>
+                    <p class="about-text">
+                        Instructor Trainer for <a href="https://www.merrithew.com" target="_blank" rel="noopener">www.merrithew.com</a>. Certified STOTT PILATES Instructor all equipment. Certified Injuries and Special Population (shoulder, cancer rehab, osteoporosis, pre and postnatal). Certified Total Barre. Certified aerobics, kettlebells, TRX, spinning, BOSU, circuit training and many more.
+                    </p>
+                </div>
+                <div class="about-image-col animate-on-scroll">
+                    <img src="assets/about-right.png" alt="Khadijah - Julles Studio founder" class="about-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section container">
+            <h2 class="testimonials-title text-center animate-on-scroll">Testimonials</h2>
+            
+            <div class="testimonials-slider-container animate-on-scroll" id="testimonials-slider-container">
+                <div class="testimonials-track" id="testimonials-track">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote" dir="rtl">على كثر ما اشتركت في نوادي...معاكم قاعدة احصل نتيجة. والتنوع في الكالسات عرفت شنو احتاج أركز عليه، وعرفت كل تمرين شلون يفيدني.</p>
+                        <h4 class="testimonial-author">Natasha Oakley</h4>
+                        <span class="testimonial-handle">@natashaoakley</span>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">البيئة هنا مرحبة للغاية، ونظيفة، وآمنة. أحب التوجيهات والتعديلات الشخصية التي نتلقاها أثناء الحصة</p>
+                        <h4 class="testimonial-author">Sarah Al-Gharabally</h4>
+                        <span class="testimonial-handle">@sarah.g</span>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">لقد غيّر البيلاتس علاقتي بجسدي تماماً وخفّف من آلام أسفل الظهر لدي. خديجة رائعة!</p>
+                        <h4 class="testimonial-author">Dana Al-Mulla</h4>
+                        <span class="testimonial-handle">@dana_almulla</span>
+                    </div>
+                </div>
+                <!-- Pagination Dots -->
+                <div class="slider-dots" id="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Intro Offers Section -->
+        <section class="offers-section-outer">
+            <div class="offers-section container">
+                <h2 class="offers-title text-center animate-on-scroll">Intro Offers</h2>
+                
+                <div class="offers-grid animate-on-scroll">
+                    <!-- Card 1 -->
+                    <div class="offer-card best-value">
+                        <h3 class="offer-price">KD 45</h3>
+                        <p class="offer-details">for three pilates classes valid for two weeks</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="offer-card">
+                        <h3 class="offer-price">KD 90</h3>
+                        <p class="offer-details">for three private classes valid for two weeks</p>
+                    </div>
+                </div>
+
+                <div class="offers-cta-wrapper text-center animate-on-scroll">
+                    <a href="tel:+96566010678" class="offers-cta-btn"> Book your first class</a>
+                    <p class="offers-cta-subtext">spaces are limited.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ's Section -->
+        <section class="faq-section container">
+            <h2 class="faq-title text-center animate-on-scroll">FAQ's</h2>
+            
+            <div class="faq-accordion-container animate-on-scroll">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item active">
+                    <div class="faq-header">
+                        <h4 class="faq-question">I have an injury (neck, back, or knee). Is Pilates safe for me?</h4>
+                        <span class="faq-icon">−</span>
+                    </div>
+                    <div class="faq-body">
+                        <p class="faq-answer">Yes. Pilates is gentle on the joints and focuses on controlled, safe movement. We offer classes clearly labeled for beginners and injured clients, and our instructors guide you to move safely.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h4 class="faq-question">I've never done Pilates before. Can beginners join?</h4>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p class="faq-answer">Absolutely! We recommend starting with our beginner-friendly classes where we walk you through the fundamentals of breathing, alignment, and basic movements.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h4 class="faq-question">Will the instructor watch and guide me during class?</h4>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p class="faq-answer">Yes, our class sizes are kept small to ensure every student receives personal supervision, feedback, and hands-on corrections from the instructor.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h4 class="faq-question">I'm afraid of the Pilates machines. What if I don't know how to use them?</h4>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p class="faq-answer">There's no need to worry. Our certified instructors will introduce you to the reformer and other equipment step-by-step, ensuring you feel comfortable and safe at all times.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container text-center">
+            <img src="assets/julles-logo.svg" alt="Julles Gold Logo" class="footer-logo">
+        </div>
+        <div class="footer-accent-bar"></div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
